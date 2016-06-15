@@ -1,0 +1,12 @@
+Welcome to the VadimKey HackerRankLib wiki!
+
+All code is conforming to C++ 2011 standard and compiled with clang++ 3.7.0 and g++ 4.9.2
+
+To compile any test just run `clang++ filename.cxx -std=c++11` or the same command for g++.
+
+`abundant.h` has a class helpful for finding of abundant numbers (https://github.com/VadimKey/VadimKeyHackerRankLib).
+`abundant.t.cxx` unit tests and example of usage of class Abundant.
+
+`bigint.h` set of function for working with number what can't be represented with unsigned long long (or uint64_t)
+`bigint.t.cxx` unit tests and example of usage functions from bigint.h
+
