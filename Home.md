@@ -8,7 +8,12 @@ To compile any test just run `clang++ filename.cxx -std=c++11` or the same comma
 
 `abundant.t.cxx` unit tests and example of usage of class Abundant.
 
+
 `bigint.h` set of function for working with number what can't be represented with unsigned long long (or uint64_t)
 
 `bigint.t.cxx` unit tests and example of usage functions from bigint.h
 
+
+`eratosthen.h`	Seve of Eratosthen algorithm for finding of prime numbers
+
+`eratosthen.t.cxx` Unit test and example of usage
