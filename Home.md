@@ -4,7 +4,7 @@ All code is conforming to C++ 2011 standard and compiled with clang++ 3.7.0 and 
 
 To compile any test just run `clang++ filename.cxx -std=c++11` or the same command for g++.
 
-`abundant.h` has a class helpful for finding of abundant numbers (https://github.com/VadimKey/VadimKeyHackerRankLib).
+`abundant.h` has a class helpful for finding of [abundant numbers](https://en.wikipedia.org/wiki/Abundant_number).
 `abundant.t.cxx` unit tests and example of usage of class Abundant.
 
 `bigint.h` set of function for working with number what can't be represented with unsigned long long (or uint64_t)
