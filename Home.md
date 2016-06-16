@@ -4,6 +4,8 @@ All code is conforming to C++ 2011 standard and compiled with clang++ 3.7.0 and 
 
 To compile any test just run `clang++ filename.cxx -std=c++11` or the same command for g++. No dependencies except standard C++ library are required.
 
+> This is not a production code and not a true library, but collection of code snippets what could serve as base for speed up coding of many tasks on HackerRank.
+
 ## Numbers
 
 Set of function especially useful for solving [Project Euler+](https://www.hackerrank.com/projecteuler) challenges
