@@ -27,3 +27,8 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 
 * `fact.h` A template function for calculation of factorial (iterative version). Note that 20! is the max number what could be represented by uint64_t.
 * `fact.t.cxx` Unit test and example of usage
+
+## Combinatorics
+
+* `pascal.h` define class PascalTriangle used for effective calculations of "k choose m" or binominal coeffecient with time complexity O(1). [Wikipedia article about Pascal's triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle)
+* `pascal.t.h` Unit test and example of usage
