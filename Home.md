@@ -11,8 +11,10 @@ To compile any test just run `clang++ filename.cxx -std=c++11` or the same comma
 * `bigint.h` set of function for working with number what can't be represented with unsigned long long (or uint64_t)
 * `bigint.t.cxx` unit tests and example of usage functions from bigint.h
 
+
 * `divisors.h` class Divisors that provides methods for working with various aspects of the numbers divisors. Implements to methods: `count(x)` calculates the number of divisors of x and `sum(x)` returns the sum of divisors of x below than x itself.
 * `divisors.t.cxx` unit tests and examples of usage of Divisors. 
+
 
 * `eratosthen.h` Sieve of Eratosthen algorithm for finding of prime numbers
 * `eratosthen.t.cxx` Unit test and example of usage
