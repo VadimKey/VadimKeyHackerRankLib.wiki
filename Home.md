@@ -4,16 +4,15 @@ All code is conforming to C++ 2011 standard and compiled with clang++ 3.7.0 and 
 
 To compile any test just run `clang++ filename.cxx -std=c++11` or the same command for g++. No dependencies except standard C++ library are required.
 
-`abundant.h` has a class helpful for finding of [abundant numbers](https://en.wikipedia.org/wiki/Abundant_number).
-
-`abundant.t.cxx` unit tests and example of usage of class Abundant.
-
-
-`bigint.h` set of function for working with number what can't be represented with unsigned long long (or uint64_t)
-
-`bigint.t.cxx` unit tests and example of usage functions from bigint.h
+* `abundant.h` has a class helpful for finding of [abundant numbers](https://en.wikipedia.org/wiki/Abundant_number).
+* `abundant.t.cxx` unit tests and example of usage of class Abundant.
 
 
-`eratosthen.h`	Seve of Eratosthen algorithm for finding of prime numbers
+* `bigint.h` set of function for working with number what can't be represented with unsigned long long (or uint64_t)
+* `bigint.t.cxx` unit tests and example of usage functions from bigint.h
 
-`eratosthen.t.cxx` Unit test and example of usage
+* `divisors.h` class Divisors that provides methods for working with various aspects of the numbers divisors. Implements to methods: `count(x)` calculates the number of divisors of x and `sum(x)` returns the sum of divisors of x below than x itself.
+* `divisors.t.cxx` unit tests and examples of usage of Divisors. 
+
+* `eratosthen.h` Sieve of Eratosthen algorithm for finding of prime numbers
+* `eratosthen.t.cxx` Unit test and example of usage
