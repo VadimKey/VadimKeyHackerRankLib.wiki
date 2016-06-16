@@ -32,3 +32,8 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 
 * `pascal.h` define class PascalTriangle used for effective calculations of "k choose m" or binominal coeffecient with time complexity O(1). [Wikipedia article about Pascal's triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle)
 * `pascal.t.h` Unit test and example of usage
+
+## Dates
+
+* `dates.h` contains functions for work with dates: leap years, week days etc
+* `dates.t.cxx` Unit test and examples of usage
