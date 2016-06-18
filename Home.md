@@ -25,7 +25,7 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 * `eratosthen.h` Sieve of Eratosthen algorithm for finding of prime numbers
 * `eratosthen.t.cxx` Unit test and example of usage
 
-* `fact.h` A template function for calculation of factorial (iterative version). Note that 20! is the max number what could be represented by uint64_t.
+* `fact.h` Contains a template function for calculation of factorial (iterative version). Note that 20! is the max number what could be represented by uint64_t. Also contains the function decToFns() that converts from decimal to [factorial number system](https://en.wikipedia.org/wiki/Factorial_number_system).
 * `fact.t.cxx` Unit test and example of usage
 
 ## Combinatorics
