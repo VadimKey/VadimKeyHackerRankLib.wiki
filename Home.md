@@ -42,3 +42,8 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 
 * `sort.h` implementations of insert sort and quick sort algorithms (using Lomuto partition scheme).
 * `sort.t.cxx` Unit test and examples of usage
+
+## Utilities
+
+* `utils.h` utility functions. `pv()` is print vector as space separated line to an output stream. 
+* `utils.t.cxx` Unit test and examples of usage
