@@ -25,7 +25,7 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 * `eratosthen.h` Sieve of Eratosthen algorithm for finding of prime numbers
 * `eratosthen.t.cxx` Unit test and example of usage
 
-* `fact.h` Contains a template function for calculation of factorial (iterative version). Note that 20! is the max number what could be represented by uint64_t. Also contains the function decToFns() that converts from decimal to [factorial number system](https://en.wikipedia.org/wiki/Factorial_number_system).
+* `fact.h` Contains a template function for calculation of factorial (iterative version). Note that 20! is the max number what could be represented by uint64_t. Also contains the function decToFns() that converts from decimal to [factorial number system](https://en.wikipedia.org/wiki/Factorial_number_system) and helper function getFnsDigit().
 * `fact.t.cxx` Unit test and example of usage
 
 ## Combinatorics
@@ -37,3 +37,8 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 
 * `dates.h` contains functions for work with dates: leap years, week days etc
 * `dates.t.cxx` Unit test and examples of usage
+
+## Sorting
+
+* `sort.h` implementations of insert sort and quick sort algorithms (using Lomuto partition scheme).
+* `sort.t.cxx` Unit test and examples of usage
