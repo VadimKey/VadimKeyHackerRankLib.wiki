@@ -41,9 +41,9 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 ## Sorting
 
 * `sort.h` implementations of:
-** insert sort
-** quick sort (using Lomuto partition scheme)
-** counting sort
++ insert sort
++ quick sort (using Lomuto partition scheme)
++ counting sort
 * `sort.t.cxx` Unit test and examples of usage
 
 ## Utilities
