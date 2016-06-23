@@ -53,6 +53,6 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 * `utils.h` utility functions. `pv()` is print vector as space separated line to an output stream. 
 * `utils.t.cxx` Unit test and examples of usage
 
-## Stub main
+## Stub
 
 * `stub-vec.cxx` A stub progtam for the task where input is N and vector of N integer elements
