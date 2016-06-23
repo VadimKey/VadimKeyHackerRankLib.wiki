@@ -44,9 +44,15 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
   + insert sort
   + quick sort (using Lomuto partition scheme)
   + counting sort
+  + kth element (quickselect)
+  + median of the elements
 * `sort.t.cxx` Unit test and examples of usage
 
 ## Utilities
 
 * `utils.h` utility functions. `pv()` is print vector as space separated line to an output stream. 
 * `utils.t.cxx` Unit test and examples of usage
+
+## Stub main
+
+* `stub-vec.cxx` A stub progtam for the task where input is N and vector of N integer elements
