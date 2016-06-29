@@ -28,6 +28,9 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 * `fact.h` Contains a template function for calculation of factorial (iterative version). Note that 20! is the max number what could be represented by uint64_t. Also contains the function decToFns() that converts from decimal to [factorial number system](https://en.wikipedia.org/wiki/Factorial_number_system) and helper function getFnsDigit().
 * `fact.t.cxx` Unit test and example of usage
 
+* `num.h` implementation of gcd() (greatest common divisor) and lcm() (least common multiple) functions
+* `num.t.h` unit tests for num.h
+
 ## Combinatorics
 
 * `pascal.h` define class PascalTriangle used for effective calculations of "k choose m" or binominal coeffecient with time complexity O(1). [Wikipedia article about Pascal's triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle)
