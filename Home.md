@@ -59,3 +59,4 @@ Set of function especially useful for solving [Project Euler+](https://www.hacke
 ## Stub
 
 * `stub-vec.cxx` A stub progtam for the task where input is N and vector of N integer elements
+* `stub-tn.cxx` A stub progtam for the task where input is T (the number of tests) and then we solve the task for some N (also read from stdin). 
